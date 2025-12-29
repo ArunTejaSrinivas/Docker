@@ -1,26 +1,62 @@
-
-# DOCKER NOTES:
+# DOCKER NOTES
 --------------
+
+## Install Docker
+
 ### apt install docker.io
-This command installs the Docker software on a Linux system using the Advanced Package
-Tool (APT). It ensures that you have Docker installed and ready to use.
+```bash
+sudo apt install docker.io
+```
+This command installs Docker on a Linux system using APT. It ensures Docker Engine is installed and ready to use.
+
+---
+
+## Container Listing
+
 ### docker ps
-This command lists all the currently running Docker containers. It provides information such
-as the container ID, image name, status, ports, etc., for the active containers.
+```bash
+docker ps
+```
+Lists all currently running Docker containers with details like container ID, image, status, and ports.
+
 ### docker ps -a
-Similar to the docker ps command, but it lists all containers, including those that are not
-currently running. It provides a history of all containers that have been created.
+```bash
+docker ps -a
+```
+Lists all Docker containers including stopped and exited containers.
+
+---
+
+## Image Management
+
 ### docker pull ubuntu
-This command downloads the official Ubuntu Docker image from the Docker Hub repository.
-It fetches the image and stores it locally on your system so that you can create containers
-from it.
-### docker images or docker image ls
-This command lists all the Docker images that are available on your local system. These
-images serve as the basis for creating containers.
+```bash
+docker pull ubuntu
+```
+Downloads the official Ubuntu image from Docker Hub and stores it locally.
+
+### docker images
+```bash
+docker images
+```
+or
+```bash
+docker image ls
+```
+Lists all Docker images available on the local system.
+
+---
+
+## Container Creation
+
 ### docker create --name ubuntu01 ubuntu
-This command creates a new Docker container with the specified name ("ubuntu01") from
-the "ubuntu" image. However, this container is not started yet.
+```bash
+docker create --name ubuntu01 ubuntu
+```
+Creates a Docker container named `ubuntu01` from the Ubuntu image but does not start it.
+
 ### docker create ubuntu
-Similar to the previous command, it creates a Docker container from the "ubuntu" image but
-without specifying a name. Docker will automatically assign a random name to the
-container
+```bash
+docker create ubuntu
+```
+Creates a container from the Ubuntu image and assigns a random name automatically.
