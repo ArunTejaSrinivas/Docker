@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Repository Name
-        run: $ {{ github.GITHUB_REPOSITORY }}
+        run: echo "$GITHUB_REPOSITORY"
+      - name: Repository Name with brackets
+        run: echo "${{github.repository}}"
   
     
