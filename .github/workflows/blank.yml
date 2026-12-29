@@ -1,0 +1,10 @@
+name: workflow1 for docker testing
+on: push
+jobs:
+  testjob1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository Name
+        run: $ {{ github.GITHUB_REPOSITORY }}
+  
+    
